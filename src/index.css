@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #F8FAF9;
+    color: #0F172A;
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+}
+
+/* Light Theme Styling Utilities */
+.bg-polish-dark {
+  background-color: #F1F5F9; /* Slate 100 canvas surface */
+}
+
+.bg-polish-card {
+  background-color: #FFFFFF; /* Porcelain White Card */
+}
+
+.border-polish {
+  border-color: #E2E8F0; /* Clean Slate 200 Border */
+}
+
+.text-polish-muted {
+  color: #64748B; /* Slate 500 Subtitle/Muted Text */
+}
+
+.text-polish-light {
+  color: #334155; /* Slate 700 Body Text */
+}
+
+.btn-polish-primary {
+  background-color: #10B981;
+  color: #FFFFFF;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-polish-primary:hover {
+  background-color: #059669;
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.25);
+}

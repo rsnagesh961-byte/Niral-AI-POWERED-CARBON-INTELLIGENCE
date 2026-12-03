@@ -1,0 +1,8 @@
+{
+  "name": "Remix carbonX",
+  "description": "AI-Powered Sub-Soil Carbon Accounting \u0026 Hardware Telemetry System for Farmers",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
